@@ -1,0 +1,8 @@
+FROM ubuntu:latest
+WORKDIR /app
+COPY . /app
+RUN apt get update && \
+	apt get install -y python3
+EXPOSE 5000
+CMD ["python3","simple python hello world.py"]
+		
